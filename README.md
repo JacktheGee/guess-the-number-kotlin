@@ -109,6 +109,19 @@ Feel free to modify, learn from, and expand the project.
 
 ---
 
+## Credits
+
+Wallpapercave for the background:
+https://wallpapercave.com/wp/wp7505890.jpg
+
+Myinstants/Minecraft for the 'hurt' sound:
+https://www.myinstants.com/en/instant/minecraft-hurt/
+
+'Dreaming of Light' on itch.io for the Djinn sprite:
+https://maxymax333.itch.io/7t4e-djinn
+
+---
+
 ## Author
 
 Created by Jack Garner.
